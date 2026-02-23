@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E5E5E5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Profile Title -->
+        <TextView
+            android:text="My Profile"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Card Style Fields -->
+
+        <TextView
+            android:id="@+id/txtName"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtSpecialization"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtEmail"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtPhone"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtCases"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtExperience"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtSuccess"
+            style="@style/profileField"/>
+
+        <TextView
+            android:id="@+id/txtAddress"
+            style="@style/profileField"/>
+
+    </LinearLayout>
+</ScrollView>
